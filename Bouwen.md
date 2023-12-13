@@ -16,8 +16,8 @@
 `design.addEventListener('dblclick', RainbowAnimation)`
 `design.addEventListener('animationed', RainbowAnimation)`
 
-function RainbowAnimation() {
-  design.classList.toggle('rainbow-bg')
+`function RainbowAnimation() {`
+  `design.classList.toggle('rainbow-bg')`
 }
 
 **Ik heb meerdere soorten events:**
