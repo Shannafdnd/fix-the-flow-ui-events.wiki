@@ -11,10 +11,10 @@
 
 **Daar heb ik dit van gemaakt:**
 
-let design = document.querySelector('a:nth-of-type(2)')
+`let design = document.querySelector('a:nth-of-type(2)')`
 
-design.addEventListener('dblclick', RainbowAnimation)
-design.addEventListener('animationed', RainbowAnimation)
+`design.addEventListener('dblclick', RainbowAnimation)`
+`design.addEventListener('animationed', RainbowAnimation)`
 
 function RainbowAnimation() {
   design.classList.toggle('rainbow-bg')
